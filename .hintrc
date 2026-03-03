@@ -1,0 +1,27 @@
+{
+  "extends": [
+    "development"
+  ],
+  "browserslist": [
+    "defaults",
+    "not ie 11",
+    "not ios_saf <= 26.2",
+    "not safari <= 26.2"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "background-color: color-mix(in srgb, #26c4b8 15%, transparent)",
+          "background-color: color-mix(in srgb, #1a2329 50%, transparent)",
+          "border: 1px solid color-mix(in srgb, #242b32 50%, transparent)",
+          "background-color: color-mix(in srgb, #1a2329 80%, transparent)",
+          "border: 1px solid color-mix(in srgb, #242b32 60%, transparent)",
+          "background-color: color-mix(in srgb, tomato 15%, transparent)"
+        ]
+      }
+    ],
+    "css-prefix-order": "off"
+  }
+}
